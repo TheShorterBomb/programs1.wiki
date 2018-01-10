@@ -1,0 +1,1 @@
+Ai Program Usage Guide - The AiProgram folder has been created with only 4 scripts, by running the 4 scripts with the command prompt on windows it will run a fully functioning handwritten digit classifier that is able to identify a 28x28 image and determine the digit.
