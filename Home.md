@@ -5,3 +5,5 @@ In order to start the process you first need to run the deepneuralnet.py file in
 1. Download Anaconda for Python 3.6 - Don't forget to add it to your PATH Environment for windows, the Anaconda installer gives you an option to do this during installation. 
 2. Create 3 Python files adding deepneuralnet.py, predict.py, and train.py along with their respective code.
 3. Run deepneuralnet.py and allow it to setup all the needed files. This part might take a long time as it has to download 55,000 handwritten images.
+
+*rest of steps in progress*
